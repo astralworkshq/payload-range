@@ -1,0 +1,2 @@
+-- payload-range — minimal Lua helper module
+-- Author: @astralworkshq
